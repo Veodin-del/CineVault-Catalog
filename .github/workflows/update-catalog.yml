@@ -1,0 +1,37 @@
+name: Update CineVault Auto-Catalog
+
+on:
+  schedule:
+    # Jeden Sonntag um 04:00 UTC vollautomatisch aktualisieren
+    - cron: '0 4 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout catalog repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch new releases & refresh IMDb critic ratings
+        run: python3 scripts/update_catalog.py
+
+      - name: Commit updated catalog.json if changed
+        run: |
+          git config user.name "CineVault Bot"
+          git config user.email "bot@cinevault.local"
+          if git diff --quiet catalog.json; then
+            echo "Keine Aenderungen an catalog.json."
+          else
+            git add catalog.json
+            git commit -m "Auto-Update: Neue Filme/Serien & IMDb-Kritiken ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
