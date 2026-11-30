@@ -1,0 +1,3842 @@
+[
+  {
+    "id": "cv_001",
+    "title": "Der Herr der Ringe: Die Gefährten",
+    "originalTitle": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "type": "FILM",
+    "critic": 9.5
+  },
+  {
+    "id": "cv_002",
+    "title": "Der Herr der Ringe: Die zwei Türme",
+    "originalTitle": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "type": "FILM",
+    "critic": 9.4
+  },
+  {
+    "id": "cv_003",
+    "title": "Der Herr der Ringe: Die Rückkehr des Königs",
+    "originalTitle": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "type": "FILM",
+    "critic": 9.6
+  },
+  {
+    "id": "cv_004",
+    "title": "Interstellar",
+    "originalTitle": "Interstellar",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 9.4
+  },
+  {
+    "id": "cv_005",
+    "title": "Inception",
+    "originalTitle": "Inception",
+    "year": 2010,
+    "type": "FILM",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_006",
+    "title": "The Dark Knight",
+    "originalTitle": "The Dark Knight",
+    "year": 2008,
+    "type": "FILM",
+    "critic": 9.5
+  },
+  {
+    "id": "cv_007",
+    "title": "Dune: Part Two",
+    "originalTitle": "Dune: Part Two",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_008",
+    "title": "Dune",
+    "originalTitle": "Dune",
+    "year": 2021,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_009",
+    "title": "Blade Runner 2049",
+    "originalTitle": "Blade Runner 2049",
+    "year": 2017,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_010",
+    "title": "Blade Runner",
+    "originalTitle": "Blade Runner",
+    "year": 1982,
+    "type": "FILM",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_011",
+    "title": "Matrix",
+    "originalTitle": "Matrix",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 9.4
+  },
+  {
+    "id": "cv_012",
+    "title": "Pulp Fiction",
+    "originalTitle": "Pulp Fiction",
+    "year": 1994,
+    "type": "FILM",
+    "critic": 9.4
+  },
+  {
+    "id": "cv_013",
+    "title": "Die Verurteilten",
+    "originalTitle": "The Shawshank Redemption",
+    "year": 1994,
+    "type": "FILM",
+    "critic": 9.5
+  },
+  {
+    "id": "cv_014",
+    "title": "Schindlers Liste",
+    "originalTitle": "Schindler's List",
+    "year": 1993,
+    "type": "FILM",
+    "critic": 9.5
+  },
+  {
+    "id": "cv_015",
+    "title": "Das Imperium schlägt zurück",
+    "originalTitle": "The Empire Strikes Back",
+    "year": 1980,
+    "type": "FILM",
+    "critic": 9.4
+  },
+  {
+    "id": "cv_016",
+    "title": "Gladiator",
+    "originalTitle": "Gladiator",
+    "year": 2000,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_017",
+    "title": "Oppenheimer",
+    "originalTitle": "Oppenheimer",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_018",
+    "title": "Parasite",
+    "originalTitle": "Parasite",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_019",
+    "title": "Fight Club",
+    "originalTitle": "Fight Club",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_020",
+    "title": "Sieben",
+    "originalTitle": "Se7en",
+    "year": 1995,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_021",
+    "title": "Das Schweigen der Lämmer",
+    "originalTitle": "The Silence of the Lambs",
+    "year": 1991,
+    "type": "FILM",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_022",
+    "title": "GoodFellas – Drei Jahrzehnte in der Mafia",
+    "originalTitle": "Goodfellas",
+    "year": 1990,
+    "type": "FILM",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_023",
+    "title": "Forrest Gump",
+    "originalTitle": "Forrest Gump",
+    "year": 1994,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_024",
+    "title": "Jurassic Park",
+    "originalTitle": "Jurassic Park",
+    "year": 1993,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_025",
+    "title": "Zurück in die Zukunft",
+    "originalTitle": "Back to the Future",
+    "year": 1985,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_026",
+    "title": "Jäger des verlorenen Schatzes",
+    "originalTitle": "Raiders of the Lost Ark",
+    "year": 1981,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_027",
+    "title": "Terminator 2 – Tag der Abrechnung",
+    "originalTitle": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_028",
+    "title": "Der Soldat James Ryan",
+    "originalTitle": "Saving Private Ryan",
+    "year": 1998,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_029",
+    "title": "Shining",
+    "originalTitle": "The Shining",
+    "year": 1980,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_030",
+    "title": "Chihiros Reise ins Zauberland",
+    "originalTitle": "Spirited Away",
+    "year": 2001,
+    "type": "FILM",
+    "critic": 9.4
+  },
+  {
+    "id": "cv_031",
+    "title": "Mad Max: Fury Road",
+    "originalTitle": "Mad Max: Fury Road",
+    "year": 2015,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_032",
+    "title": "Arrival",
+    "originalTitle": "Arrival",
+    "year": 2016,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_033",
+    "title": "Whiplash",
+    "originalTitle": "Whiplash",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_034",
+    "title": "No Country for Old Men",
+    "originalTitle": "No Country for Old Men",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_035",
+    "title": "Breaking Bad",
+    "originalTitle": "Breaking Bad",
+    "year": 2008,
+    "type": "SERIE",
+    "critic": 9.6
+  },
+  {
+    "id": "cv_036",
+    "title": "Game of Thrones",
+    "originalTitle": "Game of Thrones",
+    "year": 2011,
+    "type": "SERIE",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_037",
+    "title": "Chernobyl",
+    "originalTitle": "Chernobyl",
+    "year": 2019,
+    "type": "SERIE",
+    "critic": 9.5
+  },
+  {
+    "id": "cv_038",
+    "title": "Dark",
+    "originalTitle": "Dark",
+    "year": 2017,
+    "type": "SERIE",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_039",
+    "title": "Better Call Saul",
+    "originalTitle": "Better Call Saul",
+    "year": 2015,
+    "type": "SERIE",
+    "critic": 9.4
+  },
+  {
+    "id": "cv_040",
+    "title": "The Office (US)",
+    "originalTitle": "The Office",
+    "year": 2005,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_041",
+    "title": "The Handmaid's Tale – Der Report der Magd",
+    "originalTitle": "The Handmaid's Tale",
+    "year": 2017,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_042",
+    "title": "Die Sopranos",
+    "originalTitle": "The Sopranos",
+    "year": 1999,
+    "type": "SERIE",
+    "critic": 9.5
+  },
+  {
+    "id": "cv_043",
+    "title": "The Wire",
+    "originalTitle": "The Wire",
+    "year": 2002,
+    "type": "SERIE",
+    "critic": 9.5
+  },
+  {
+    "id": "cv_044",
+    "title": "Andor",
+    "originalTitle": "Andor",
+    "year": 2022,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_045",
+    "title": "Severance",
+    "originalTitle": "Severance",
+    "year": 2022,
+    "type": "SERIE",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_046",
+    "title": "Shōgun",
+    "originalTitle": "Shōgun",
+    "year": 2024,
+    "type": "SERIE",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_047",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "originalTitle": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_048",
+    "title": "Sinners",
+    "originalTitle": "Sinners",
+    "year": 2025,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_049",
+    "title": "Das Ding aus einer anderen Welt",
+    "originalTitle": "The Thing",
+    "year": 1982,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_050",
+    "title": "Aliens – Die Rückkehr",
+    "originalTitle": "Aliens",
+    "year": 1986,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_051",
+    "title": "Stirb langsam",
+    "originalTitle": "Die Hard",
+    "year": 1988,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_052",
+    "title": "Scarface",
+    "originalTitle": "Scarface",
+    "year": 1983,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_053",
+    "title": "Es war einmal in Amerika",
+    "originalTitle": "Once Upon a Time in America",
+    "year": 1984,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_054",
+    "title": "Das Boot",
+    "originalTitle": "Das Boot",
+    "year": 1981,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_055",
+    "title": "Amadeus",
+    "originalTitle": "Amadeus",
+    "year": 1984,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_056",
+    "title": "Full Metal Jacket",
+    "originalTitle": "Full Metal Jacket",
+    "year": 1987,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_057",
+    "title": "Der Club der toten Dichter",
+    "originalTitle": "Dead Poets Society",
+    "year": 1989,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_058",
+    "title": "Stand by Me – Das Geheimnis eines Sommers",
+    "originalTitle": "Stand by Me",
+    "year": 1986,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_059",
+    "title": "Terminator",
+    "originalTitle": "The Terminator",
+    "year": 1984,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_060",
+    "title": "Indiana Jones und der letzte Kreuzzug",
+    "originalTitle": "Indiana Jones and the Last Crusade",
+    "year": 1989,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_061",
+    "title": "Die Rückkehr der Jedi-Ritter",
+    "originalTitle": "Return of the Jedi",
+    "year": 1983,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_062",
+    "title": "Cinema Paradiso",
+    "originalTitle": "Cinema Paradiso",
+    "year": 1988,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_063",
+    "title": "Heat",
+    "originalTitle": "Heat",
+    "year": 1995,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_064",
+    "title": "Die üblichen Verdächtigen",
+    "originalTitle": "The Usual Suspects",
+    "year": 1995,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_065",
+    "title": "Léon – Der Profi",
+    "originalTitle": "Léon: The Professional",
+    "year": 1994,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_066",
+    "title": "Braveheart",
+    "originalTitle": "Braveheart",
+    "year": 1995,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_067",
+    "title": "The Green Mile",
+    "originalTitle": "The Green Mile",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_068",
+    "title": "Good Will Hunting",
+    "originalTitle": "Good Will Hunting",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_069",
+    "title": "The Big Lebowski",
+    "originalTitle": "The Big Lebowski",
+    "year": 1998,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_070",
+    "title": "Die Truman Show",
+    "originalTitle": "The Truman Show",
+    "year": 1998,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_071",
+    "title": "Fargo",
+    "originalTitle": "Fargo",
+    "year": 1996,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_072",
+    "title": "L.A. Confidential",
+    "originalTitle": "L.A. Confidential",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_073",
+    "title": "Casino",
+    "originalTitle": "Casino",
+    "year": 1995,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_074",
+    "title": "Reservoir Dogs",
+    "originalTitle": "Reservoir Dogs",
+    "year": 1992,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_075",
+    "title": "12 Monkeys",
+    "originalTitle": "12 Monkeys",
+    "year": 1995,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_076",
+    "title": "Das fünfte Element",
+    "originalTitle": "The Fifth Element",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_077",
+    "title": "Der König der Löwen",
+    "originalTitle": "The Lion King",
+    "year": 1994,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_078",
+    "title": "Das Leben ist schön",
+    "originalTitle": "Life Is Beautiful",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_079",
+    "title": "American History X",
+    "originalTitle": "American History X",
+    "year": 1998,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_080",
+    "title": "Und täglich grüßt das Murmeltier",
+    "originalTitle": "Groundhog Day",
+    "year": 1993,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_081",
+    "title": "Memento",
+    "originalTitle": "Memento",
+    "year": 2000,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_082",
+    "title": "Prestige – Die Meister der Magie",
+    "originalTitle": "The Prestige",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_083",
+    "title": "Departed – Unter Feinden",
+    "originalTitle": "The Departed",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_084",
+    "title": "Inglourious Basterds",
+    "originalTitle": "Inglourious Basterds",
+    "year": 2009,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_085",
+    "title": "Django Unchained",
+    "originalTitle": "Django Unchained",
+    "year": 2012,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_086",
+    "title": "Shutter Island",
+    "originalTitle": "Shutter Island",
+    "year": 2010,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_087",
+    "title": "Prisoners",
+    "originalTitle": "Prisoners",
+    "year": 2013,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_088",
+    "title": "Sicario",
+    "originalTitle": "Sicario",
+    "year": 2015,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_089",
+    "title": "There Will Be Blood",
+    "originalTitle": "There Will Be Blood",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_090",
+    "title": "City of God",
+    "originalTitle": "City of God",
+    "year": 2002,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_091",
+    "title": "Oldboy",
+    "originalTitle": "Oldboy",
+    "year": 2003,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_092",
+    "title": "Das Leben der Anderen",
+    "originalTitle": "The Lives of Others",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_093",
+    "title": "Der Pianist",
+    "originalTitle": "The Pianist",
+    "year": 2002,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_094",
+    "title": "Ziemlich beste Freunde",
+    "originalTitle": "The Intouchables",
+    "year": 2011,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_095",
+    "title": "The Wolf of Wall Street",
+    "originalTitle": "The Wolf of Wall Street",
+    "year": 2013,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_096",
+    "title": "Grand Budapest Hotel",
+    "originalTitle": "The Grand Budapest Hotel",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_097",
+    "title": "Drive",
+    "originalTitle": "Drive",
+    "year": 2011,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_098",
+    "title": "Gone Girl – Das perfekte Opfer",
+    "originalTitle": "Gone Girl",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_099",
+    "title": "Zodiac – Die Spur des Killers",
+    "originalTitle": "Zodiac",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_100",
+    "title": "The Social Network",
+    "originalTitle": "The Social Network",
+    "year": 2010,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_101",
+    "title": "1917",
+    "originalTitle": "1917",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_102",
+    "title": "Joker",
+    "originalTitle": "Joker",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_103",
+    "title": "Knives Out – Mord ist Familiensache",
+    "originalTitle": "Knives Out",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_104",
+    "title": "Get Out",
+    "originalTitle": "Get Out",
+    "year": 2017,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_105",
+    "title": "Hereditary – Das Vermächtnis",
+    "originalTitle": "Hereditary",
+    "year": 2018,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_106",
+    "title": "Everything Everywhere All at Once",
+    "originalTitle": "Everything Everywhere All at Once",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_107",
+    "title": "Top Gun: Maverick",
+    "originalTitle": "Top Gun: Maverick",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_108",
+    "title": "The Batman",
+    "originalTitle": "The Batman",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_109",
+    "title": "Im Westen nichts Neues",
+    "originalTitle": "All Quiet on the Western Front",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_110",
+    "title": "Anatomie eines Falls",
+    "originalTitle": "Anatomy of a Fall",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_111",
+    "title": "Poor Things",
+    "originalTitle": "Poor Things",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_112",
+    "title": "Der Brutalist",
+    "originalTitle": "The Brutalist",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_113",
+    "title": "Konklave",
+    "originalTitle": "Conclave",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_114",
+    "title": "F1",
+    "originalTitle": "F1",
+    "year": 2025,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_115",
+    "title": "True Detective (Staffel 1)",
+    "originalTitle": "True Detective",
+    "year": 2014,
+    "type": "SERIE",
+    "critic": 9.4
+  },
+  {
+    "id": "cv_116",
+    "title": "Band of Brothers – Wir waren wie Brüder",
+    "originalTitle": "Band of Brothers",
+    "year": 2001,
+    "type": "SERIE",
+    "critic": 9.5
+  },
+  {
+    "id": "cv_117",
+    "title": "Succession",
+    "originalTitle": "Succession",
+    "year": 2018,
+    "type": "SERIE",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_118",
+    "title": "The Last of Us",
+    "originalTitle": "The Last of Us",
+    "year": 2023,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_119",
+    "title": "Fallout",
+    "originalTitle": "Fallout",
+    "year": 2024,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_120",
+    "title": "Arcane",
+    "originalTitle": "Arcane",
+    "year": 2021,
+    "type": "SERIE",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_121",
+    "title": "Stranger Things",
+    "originalTitle": "Stranger Things",
+    "year": 2016,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_122",
+    "title": "Fargo (Serie)",
+    "originalTitle": "Fargo",
+    "year": 2014,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_123",
+    "title": "The Bear: King of the Kitchen",
+    "originalTitle": "The Bear",
+    "year": 2022,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_124",
+    "title": "Silo",
+    "originalTitle": "Silo",
+    "year": 2023,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_125",
+    "title": "The Expanse",
+    "originalTitle": "The Expanse",
+    "year": 2015,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_126",
+    "title": "Mindhunter",
+    "originalTitle": "Mindhunter",
+    "year": 2017,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_127",
+    "title": "Mr. Robot",
+    "originalTitle": "Mr. Robot",
+    "year": 2015,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_128",
+    "title": "Twin Peaks",
+    "originalTitle": "Twin Peaks",
+    "year": 1990,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_129",
+    "title": "Star Trek: Das nächste Jahrhundert",
+    "originalTitle": "Star Trek: The Next Generation",
+    "year": 1987,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_130",
+    "title": "Star Trek: Deep Space Nine",
+    "originalTitle": "Star Trek: Deep Space Nine",
+    "year": 1993,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_131",
+    "title": "The Mandalorian",
+    "originalTitle": "The Mandalorian",
+    "year": 2019,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_132",
+    "title": "House of the Dragon",
+    "originalTitle": "House of the Dragon",
+    "year": 2022,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_133",
+    "title": "Peaky Blinders – Gangs of Birmingham",
+    "originalTitle": "Peaky Blinders",
+    "year": 2013,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_134",
+    "title": "Ted Lasso",
+    "originalTitle": "Ted Lasso",
+    "year": 2020,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_135",
+    "title": "Slow Horses – Ein Fall für Jackson Lamb",
+    "originalTitle": "Slow Horses",
+    "year": 2022,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_136",
+    "title": "Babylon Berlin",
+    "originalTitle": "Babylon Berlin",
+    "year": 2017,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_137",
+    "title": "The Penguin",
+    "originalTitle": "The Penguin",
+    "year": 2024,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_138",
+    "title": "Cyberpunk: Edgerunners",
+    "originalTitle": "Cyberpunk: Edgerunners",
+    "year": 2022,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_139",
+    "title": "Akte X – Die unheimlichen Fälle des FBI",
+    "originalTitle": "The X-Files",
+    "year": 1993,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_140",
+    "title": "Lost",
+    "originalTitle": "Lost",
+    "year": 2004,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_141",
+    "title": "Sherlock",
+    "originalTitle": "Sherlock",
+    "year": 2010,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_142",
+    "title": "Adolescence",
+    "originalTitle": "Adolescence",
+    "year": 2025,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_143",
+    "title": "Prinzessin Mononoke",
+    "originalTitle": "Princess Mononoke",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_144",
+    "title": "Akira",
+    "originalTitle": "Akira",
+    "year": 1988,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_145",
+    "title": "Ghost in the Shell",
+    "originalTitle": "Ghost in the Shell",
+    "year": 1995,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_146",
+    "title": "Die letzten Glühwürmchen",
+    "originalTitle": "Grave of the Fireflies",
+    "year": 1988,
+    "type": "FILM",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_147",
+    "title": "Das wandelnde Schloss",
+    "originalTitle": "Howl's Moving Castle",
+    "year": 2004,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_148",
+    "title": "Your Name. – Gestern, heute und für immer",
+    "originalTitle": "Your Name",
+    "year": 2016,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_149",
+    "title": "Spider-Man: A New Universe",
+    "originalTitle": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_150",
+    "title": "WALL·E – Der Letzte räumt die Erde auf",
+    "originalTitle": "WALL-E",
+    "year": 2008,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_151",
+    "title": "Ex Machina",
+    "originalTitle": "Ex Machina",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_152",
+    "title": "Children of Men",
+    "originalTitle": "Children of Men",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_153",
+    "title": "District 9",
+    "originalTitle": "District 9",
+    "year": 2009,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_154",
+    "title": "Der Marsianer – Rettet Mark Watney",
+    "originalTitle": "The Martian",
+    "year": 2015,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_155",
+    "title": "Rogue One: A Star Wars Story",
+    "originalTitle": "Rogue One: A Star Wars Story",
+    "year": 2016,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_156",
+    "title": "Star Trek II: Der Zorn des Khan",
+    "originalTitle": "Star Trek II: The Wrath of Khan",
+    "year": 1982,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_157",
+    "title": "Star Trek (2009)",
+    "originalTitle": "Star Trek (2009)",
+    "year": 2009,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_158",
+    "title": "Pans Labyrinth",
+    "originalTitle": "Pan's Labyrinth",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_159",
+    "title": "Avatar – Aufbruch nach Pandora",
+    "originalTitle": "Avatar",
+    "year": 2009,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_160",
+    "title": "Her",
+    "originalTitle": "Her",
+    "year": 2013,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_161",
+    "title": "Edge of Tomorrow",
+    "originalTitle": "Edge of Tomorrow",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_162",
+    "title": "Gattaca",
+    "originalTitle": "Gattaca",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_163",
+    "title": "Total Recall – Die totale Erinnerung",
+    "originalTitle": "Total Recall",
+    "year": 1990,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_164",
+    "title": "E.T. – Der Außerirdische",
+    "originalTitle": "E.T. the Extra-Terrestrial",
+    "year": 1982,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_165",
+    "title": "Der wilde Roboter",
+    "originalTitle": "The Wild Robot",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_166",
+    "title": "Der Junge und der Reiher",
+    "originalTitle": "The Boy and the Heron",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_167",
+    "title": "The Odyssey",
+    "originalTitle": "The Odyssey",
+    "year": 2026,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_168",
+    "title": "Dune: Messiah",
+    "originalTitle": "Dune: Messiah",
+    "year": 2026,
+    "type": "FILM",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_169",
+    "title": "Avengers: Doomsday",
+    "originalTitle": "Avengers: Doomsday",
+    "year": 2026,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_170",
+    "title": "The Mandalorian & Grogu",
+    "originalTitle": "The Mandalorian & Grogu",
+    "year": 2026,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_171",
+    "title": "Project Hail Mary – Der Astronaut",
+    "originalTitle": "Project Hail Mary",
+    "year": 2026,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_172",
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "originalTitle": "Spider-Man: Beyond the Spider-Verse",
+    "year": 2027,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_173",
+    "title": "The Batman Part II",
+    "originalTitle": "The Batman Part II",
+    "year": 2027,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_174",
+    "title": "The Lord of the Rings: The Hunt for Gollum",
+    "originalTitle": "The Lord of the Rings: The Hunt for Gollum",
+    "year": 2027,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_175",
+    "title": "Star Wars: Starfighter",
+    "originalTitle": "Star Wars: Starfighter",
+    "year": 2027,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_176",
+    "title": "A Knight of the Seven Kingdoms",
+    "originalTitle": "A Knight of the Seven Kingdoms",
+    "year": 2026,
+    "type": "SERIE",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_177",
+    "title": "Blade Runner 2099",
+    "originalTitle": "Blade Runner 2099",
+    "year": 2026,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_178",
+    "title": "Neuromancer",
+    "originalTitle": "Neuromancer",
+    "year": 2027,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_179",
+    "title": "Severance – Staffel 3",
+    "originalTitle": "Severance",
+    "year": 2027,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_180",
+    "title": "House of the Dragon – Staffel 3",
+    "originalTitle": "House of the Dragon",
+    "year": 2026,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_181",
+    "title": "Shōgun – Staffel 2",
+    "originalTitle": "Shōgun",
+    "year": 2027,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_182",
+    "title": "Avatar: Fire and Ash",
+    "originalTitle": "Avatar: Fire and Ash",
+    "year": 2025,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_183",
+    "title": "The Studio",
+    "originalTitle": "The Studio",
+    "year": 2025,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_184",
+    "title": "Pluribus",
+    "originalTitle": "Pluribus",
+    "year": 2026,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_185",
+    "title": "Der Elefantenmensch",
+    "originalTitle": "The Elephant Man",
+    "year": 1980,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_186",
+    "title": "Wie ein wilder Stier",
+    "originalTitle": "Raging Bull",
+    "year": 1980,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_187",
+    "title": "Blues Brothers",
+    "originalTitle": "The Blues Brothers",
+    "year": 1980,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_188",
+    "title": "Mad Max II – Der Vollstrecker",
+    "originalTitle": "Mad Max 2",
+    "year": 1981,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_189",
+    "title": "Rambo – First Blood",
+    "originalTitle": "First Blood",
+    "year": 1982,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_190",
+    "title": "Gandhi",
+    "originalTitle": "Gandhi",
+    "year": 1982,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_191",
+    "title": "Ghostbusters – Die Geisterjäger",
+    "originalTitle": "Ghostbusters",
+    "year": 1984,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_192",
+    "title": "Paris, Texas",
+    "originalTitle": "Paris, Texas",
+    "year": 1984,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_193",
+    "title": "The Breakfast Club",
+    "originalTitle": "The Breakfast Club",
+    "year": 1985,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_194",
+    "title": "Die Goonies",
+    "originalTitle": "The Goonies",
+    "year": 1985,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_195",
+    "title": "Ran",
+    "originalTitle": "Ran",
+    "year": 1985,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_196",
+    "title": "Platoon",
+    "originalTitle": "Platoon",
+    "year": 1986,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_197",
+    "title": "Blue Velvet",
+    "originalTitle": "Blue Velvet",
+    "year": 1986,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_198",
+    "title": "Top Gun – Sie fürchten weder Tod noch Teufel",
+    "originalTitle": "Top Gun",
+    "year": 1986,
+    "type": "FILM",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_199",
+    "title": "Die Fliege",
+    "originalTitle": "The Fly",
+    "year": 1986,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_200",
+    "title": "Predator",
+    "originalTitle": "Predator",
+    "year": 1987,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_201",
+    "title": "RoboCop",
+    "originalTitle": "RoboCop",
+    "year": 1987,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_202",
+    "title": "The Untouchables – Die Unbestechlichen",
+    "originalTitle": "The Untouchables",
+    "year": 1987,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_203",
+    "title": "Der Himmel über Berlin",
+    "originalTitle": "Wings of Desire",
+    "year": 1987,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_204",
+    "title": "Rain Man",
+    "originalTitle": "Rain Man",
+    "year": 1988,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_205",
+    "title": "Die nackte Kanone",
+    "originalTitle": "The Naked Gun",
+    "year": 1988,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_206",
+    "title": "Zurück in die Zukunft II",
+    "originalTitle": "Back to the Future Part II",
+    "year": 1989,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_207",
+    "title": "Do the Right Thing",
+    "originalTitle": "Do the Right Thing",
+    "year": 1989,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_208",
+    "title": "Der mit dem Wolf tanzt",
+    "originalTitle": "Dances with Wolves",
+    "year": 1990,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_209",
+    "title": "Jagd auf Roter Oktober",
+    "originalTitle": "The Hunt for Red October",
+    "year": 1990,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_210",
+    "title": "Edward mit den Scherenhänden",
+    "originalTitle": "Edward Scissorhands",
+    "year": 1990,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_211",
+    "title": "Kevin – Allein zu Haus",
+    "originalTitle": "Home Alone",
+    "year": 1990,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_212",
+    "title": "Erbarmungslos",
+    "originalTitle": "Unforgiven",
+    "year": 1992,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_213",
+    "title": "Eine Frage der Ehre",
+    "originalTitle": "A Few Good Men",
+    "year": 1992,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_214",
+    "title": "Auf der Flucht",
+    "originalTitle": "The Fugitive",
+    "year": 1993,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_215",
+    "title": "True Romance",
+    "originalTitle": "True Romance",
+    "year": 1993,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_216",
+    "title": "Speed",
+    "originalTitle": "Speed",
+    "year": 1994,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_217",
+    "title": "Apollo 13",
+    "originalTitle": "Apollo 13",
+    "year": 1995,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_218",
+    "title": "Toy Story",
+    "originalTitle": "Toy Story",
+    "year": 1995,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_219",
+    "title": "Trainspotting – Neue Helden",
+    "originalTitle": "Trainspotting",
+    "year": 1996,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_220",
+    "title": "The Rock – Fels der Entscheidung",
+    "originalTitle": "The Rock",
+    "year": 1996,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_221",
+    "title": "Independence Day",
+    "originalTitle": "Independence Day",
+    "year": 1996,
+    "type": "FILM",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_222",
+    "title": "Titanic",
+    "originalTitle": "Titanic",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_223",
+    "title": "Men in Black",
+    "originalTitle": "Men in Black",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_224",
+    "title": "The Game",
+    "originalTitle": "The Game",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_225",
+    "title": "Bube, Dame, König, grAS",
+    "originalTitle": "Lock, Stock and Two Smoking Barrels",
+    "year": 1998,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_226",
+    "title": "Lola rennt",
+    "originalTitle": "Run Lola Run",
+    "year": 1998,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_227",
+    "title": "The Sixth Sense",
+    "originalTitle": "The Sixth Sense",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_228",
+    "title": "American Beauty",
+    "originalTitle": "American Beauty",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_229",
+    "title": "Magnolia",
+    "originalTitle": "Magnolia",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_230",
+    "title": "Die Mumie",
+    "originalTitle": "The Mummy",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_231",
+    "title": "Snatch – Schweine und Diamanten",
+    "originalTitle": "Snatch",
+    "year": 2000,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_232",
+    "title": "Requiem for a Dream",
+    "originalTitle": "Requiem for a Dream",
+    "year": 2000,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_233",
+    "title": "American Psycho",
+    "originalTitle": "American Psycho",
+    "year": 2000,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_234",
+    "title": "Die fabelhafte Welt der Amélie",
+    "originalTitle": "Amélie",
+    "year": 2001,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_235",
+    "title": "Mulholland Drive – Straße der Finsternis",
+    "originalTitle": "Mulholland Drive",
+    "year": 2001,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_236",
+    "title": "Donnie Darko",
+    "originalTitle": "Donnie Darko",
+    "year": 2001,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_237",
+    "title": "Ocean's Eleven",
+    "originalTitle": "Ocean's Eleven",
+    "year": 2001,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_238",
+    "title": "A Beautiful Mind – Genie und Wahnsinn",
+    "originalTitle": "A Beautiful Mind",
+    "year": 2001,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_239",
+    "title": "Catch Me If You Can",
+    "originalTitle": "Catch Me If You Can",
+    "year": 2002,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_240",
+    "title": "Die Bourne Identität",
+    "originalTitle": "The Bourne Identity",
+    "year": 2002,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_241",
+    "title": "Fluch der Karibik",
+    "originalTitle": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": 2003,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_242",
+    "title": "Kill Bill: Volume 1",
+    "originalTitle": "Kill Bill: Volume 1",
+    "year": 2003,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_243",
+    "title": "Lost in Translation",
+    "originalTitle": "Lost in Translation",
+    "year": 2003,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_244",
+    "title": "Memories of Murder",
+    "originalTitle": "Memories of Murder",
+    "year": 2003,
+    "type": "FILM",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_245",
+    "title": "Vergiss mein nicht!",
+    "originalTitle": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_246",
+    "title": "Der Untergang",
+    "originalTitle": "Downfall",
+    "year": 2004,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_247",
+    "title": "Collateral",
+    "originalTitle": "Collateral",
+    "year": 2004,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_248",
+    "title": "Batman Begins",
+    "originalTitle": "Batman Begins",
+    "year": 2005,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_249",
+    "title": "V wie Vendetta",
+    "originalTitle": "V wie Vendetta",
+    "year": 2005,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_250",
+    "title": "Sin City",
+    "originalTitle": "Sin City",
+    "year": 2005,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_251",
+    "title": "James Bond 007: Casino Royale",
+    "originalTitle": "Casino Royale",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_252",
+    "title": "Blood Diamond",
+    "originalTitle": "Blood Diamond",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_253",
+    "title": "Into the Wild",
+    "originalTitle": "Into the Wild",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_254",
+    "title": "Gran Torino",
+    "originalTitle": "Gran Torino",
+    "year": 2008,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_255",
+    "title": "Slumdog Millionär",
+    "originalTitle": "Slumdog Millionaire",
+    "year": 2008,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_256",
+    "title": "Brügge sehen... und sterben?",
+    "originalTitle": "In Bruges",
+    "year": 2008,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_257",
+    "title": "Black Swan",
+    "originalTitle": "Black Swan",
+    "year": 2010,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_258",
+    "title": "Die Kunst zu gewinnen – Moneyball",
+    "originalTitle": "Moneyball",
+    "year": 2011,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_259",
+    "title": "Warrior",
+    "originalTitle": "Warrior",
+    "year": 2011,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_260",
+    "title": "James Bond 007: Skyfall",
+    "originalTitle": "Skyfall",
+    "year": 2012,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_261",
+    "title": "The Dark Knight Rises",
+    "originalTitle": "The Dark Knight Rises",
+    "year": 2012,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_262",
+    "title": "Die Jagd",
+    "originalTitle": "The Hunt",
+    "year": 2012,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_263",
+    "title": "Rush – Alles für den Sieg",
+    "originalTitle": "Rush",
+    "year": 2013,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_264",
+    "title": "12 Years a Slave",
+    "originalTitle": "12 Years a Slave",
+    "year": 2013,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_265",
+    "title": "Gravity",
+    "originalTitle": "Gravity",
+    "year": 2013,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_266",
+    "title": "Nightcrawler – Jede Nacht hat ihren Preis",
+    "originalTitle": "Nightcrawler",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_267",
+    "title": "Birdman",
+    "originalTitle": "Birdman",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_268",
+    "title": "John Wick",
+    "originalTitle": "John Wick",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_269",
+    "title": "The Imitation Game – Ein streng geheimes Leben",
+    "originalTitle": "The Imitation Game",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_270",
+    "title": "The Revenant – Der Rückkehrer",
+    "originalTitle": "The Revenant",
+    "year": 2015,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_271",
+    "title": "Spotlight",
+    "originalTitle": "Spotlight",
+    "year": 2015,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_272",
+    "title": "The Big Short",
+    "originalTitle": "The Big Short",
+    "year": 2015,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_273",
+    "title": "La La Land",
+    "originalTitle": "La La Land",
+    "year": 2016,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_274",
+    "title": "Hacksaw Ridge – Die Entscheidung",
+    "originalTitle": "Hacksaw Ridge",
+    "year": 2016,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_275",
+    "title": "Hell or High Water",
+    "originalTitle": "Hell or High Water",
+    "year": 2016,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_276",
+    "title": "Dunkirk",
+    "originalTitle": "Dunkirk",
+    "year": 2017,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_277",
+    "title": "Three Billboards Outside Ebbing, Missouri",
+    "originalTitle": "Three Billboards Outside Ebbing, Missouri",
+    "year": 2017,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_278",
+    "title": "Baby Driver",
+    "originalTitle": "Baby Driver",
+    "year": 2017,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_279",
+    "title": "Green Book – Eine besondere Freundschaft",
+    "originalTitle": "Green Book",
+    "year": 2018,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_280",
+    "title": "Avengers: Infinity War",
+    "originalTitle": "Avengers: Infinity War",
+    "year": 2018,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_281",
+    "title": "Avengers: Endgame",
+    "originalTitle": "Avengers: Endgame",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_282",
+    "title": "Le Mans 66 – Gegen jede Chance",
+    "originalTitle": "Ford v Ferrari",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_283",
+    "title": "Once Upon a Time in Hollywood",
+    "originalTitle": "Once Upon a Time in Hollywood",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_284",
+    "title": "Jojo Rabbit",
+    "originalTitle": "Jojo Rabbit",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_285",
+    "title": "Der Leuchtturm",
+    "originalTitle": "The Lighthouse",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_286",
+    "title": "Tenet",
+    "originalTitle": "Tenet",
+    "year": 2020,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_287",
+    "title": "Der Rausch",
+    "originalTitle": "Another Round",
+    "year": 2020,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_288",
+    "title": "The Father",
+    "originalTitle": "The Father",
+    "year": 2020,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_289",
+    "title": "Soul",
+    "originalTitle": "Soul",
+    "year": 2020,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_290",
+    "title": "Spider-Man: No Way Home",
+    "originalTitle": "Spider-Man: No Way Home",
+    "year": 2021,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_291",
+    "title": "The Green Knight",
+    "originalTitle": "The Green Knight",
+    "year": 2021,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_292",
+    "title": "The Last Duel",
+    "originalTitle": "The Last Duel",
+    "year": 2021,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_293",
+    "title": "The Banshees of Inisherin",
+    "originalTitle": "The Banshees of Inisherin",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_294",
+    "title": "Aftersun",
+    "originalTitle": "Aftersun",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_295",
+    "title": "The Northman",
+    "originalTitle": "The Northman",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_296",
+    "title": "TÁR",
+    "originalTitle": "TÁR",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_297",
+    "title": "Bullet Train",
+    "originalTitle": "Bullet Train",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_298",
+    "title": "Avatar: The Way of Water",
+    "originalTitle": "Avatar: The Way of Water",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_299",
+    "title": "Prey",
+    "originalTitle": "Prey",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_300",
+    "title": "Killers of the Flower Moon",
+    "originalTitle": "Killers of the Flower Moon",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_301",
+    "title": "The Holdovers",
+    "originalTitle": "The Holdovers",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_302",
+    "title": "Past Lives – In einem anderen Leben",
+    "originalTitle": "Past Lives",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_303",
+    "title": "Godzilla Minus One",
+    "originalTitle": "Godzilla Minus One",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_304",
+    "title": "John Wick: Kapitel 4",
+    "originalTitle": "John Wick: Chapter 4",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_305",
+    "title": "The Zone of Interest",
+    "originalTitle": "The Zone of Interest",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_306",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "originalTitle": "Guardians of the Galaxy Vol. 3",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_307",
+    "title": "Dungeons & Dragons: Ehre unter Dieben",
+    "originalTitle": "Dungeons & Dragons: Honor Among Thieves",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_308",
+    "title": "Mission: Impossible – Dead Reckoning",
+    "originalTitle": "Mission: Impossible – Dead Reckoning",
+    "year": 2023,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_309",
+    "title": "Furiosa: A Mad Max Saga",
+    "originalTitle": "Furiosa: A Mad Max Saga",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_310",
+    "title": "Civil War",
+    "originalTitle": "Civil War",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_311",
+    "title": "The Substance",
+    "originalTitle": "The Substance",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_312",
+    "title": "Anora",
+    "originalTitle": "Anora",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_313",
+    "title": "Nosferatu – Der Untote",
+    "originalTitle": "Nosferatu",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_314",
+    "title": "Alien: Romulus",
+    "originalTitle": "Alien: Romulus",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_315",
+    "title": "Flow",
+    "originalTitle": "Flow",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_316",
+    "title": "Challengers – Rivalen",
+    "originalTitle": "Challengers",
+    "year": 2024,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_317",
+    "title": "Mickey 17",
+    "originalTitle": "Mickey 17",
+    "year": 2025,
+    "type": "FILM",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_318",
+    "title": "28 Years Later",
+    "originalTitle": "28 Years Later",
+    "year": 2025,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_319",
+    "title": "One Battle After Another",
+    "originalTitle": "One Battle After Another",
+    "year": 2025,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_320",
+    "title": "Mission: Impossible – The Final Reckoning",
+    "originalTitle": "Mission: Impossible – The Final Reckoning",
+    "year": 2025,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_321",
+    "title": "Superman",
+    "originalTitle": "Superman",
+    "year": 2025,
+    "type": "FILM",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_322",
+    "title": "Mad Men",
+    "originalTitle": "Mad Men",
+    "year": 2007,
+    "type": "SERIE",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_323",
+    "title": "The West Wing – Im Zentrum der Macht",
+    "originalTitle": "The West Wing",
+    "year": 1999,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_324",
+    "title": "Six Feet Under – Gestorben wird immer",
+    "originalTitle": "Six Feet Under",
+    "year": 2001,
+    "type": "SERIE",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_325",
+    "title": "Deadwood",
+    "originalTitle": "Deadwood",
+    "year": 2004,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_326",
+    "title": "Battlestar Galactica",
+    "originalTitle": "Battlestar Galactica",
+    "year": 2004,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_327",
+    "title": "Firefly – Der Aufbruch der Serenity",
+    "originalTitle": "Firefly",
+    "year": 2002,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_328",
+    "title": "Friends",
+    "originalTitle": "Friends",
+    "year": 1994,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_329",
+    "title": "Seinfeld",
+    "originalTitle": "Seinfeld",
+    "year": 1989,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_330",
+    "title": "Scrubs – Die Anfänger",
+    "originalTitle": "Scrubs",
+    "year": 2001,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_331",
+    "title": "Stromberg",
+    "originalTitle": "Stromberg",
+    "year": 2004,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_332",
+    "title": "Parks and Recreation",
+    "originalTitle": "Parks and Recreation",
+    "year": 2009,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_333",
+    "title": "Brooklyn Nine-Nine",
+    "originalTitle": "Brooklyn Nine-Nine",
+    "year": 2013,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_334",
+    "title": "Community",
+    "originalTitle": "Community",
+    "year": 2009,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_335",
+    "title": "Fleabag",
+    "originalTitle": "Fleabag",
+    "year": 2016,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_336",
+    "title": "The Boys",
+    "originalTitle": "The Boys",
+    "year": 2019,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_337",
+    "title": "Narcos",
+    "originalTitle": "Narcos",
+    "year": 2015,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_338",
+    "title": "Ozark",
+    "originalTitle": "Ozark",
+    "year": 2017,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_339",
+    "title": "Black Mirror",
+    "originalTitle": "Black Mirror",
+    "year": 2011,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_340",
+    "title": "Westworld",
+    "originalTitle": "Westworld",
+    "year": 2016,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_341",
+    "title": "The Leftovers",
+    "originalTitle": "The Leftovers",
+    "year": 2014,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_342",
+    "title": "BoJack Horseman",
+    "originalTitle": "BoJack Horseman",
+    "year": 2014,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_343",
+    "title": "Attack on Titan",
+    "originalTitle": "Attack on Titan",
+    "year": 2013,
+    "type": "SERIE",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_344",
+    "title": "Death Note",
+    "originalTitle": "Death Note",
+    "year": 2006,
+    "type": "SERIE",
+    "critic": 9.1
+  },
+  {
+    "id": "cv_345",
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "originalTitle": "Fullmetal Alchemist: Brotherhood",
+    "year": 2009,
+    "type": "SERIE",
+    "critic": 9.3
+  },
+  {
+    "id": "cv_346",
+    "title": "Cowboy Bebop",
+    "originalTitle": "Cowboy Bebop",
+    "year": 1998,
+    "type": "SERIE",
+    "critic": 9.2
+  },
+  {
+    "id": "cv_347",
+    "title": "Avatar – Der Herr der Elemente",
+    "originalTitle": "Avatar: The Last Airbender",
+    "year": 2005,
+    "type": "SERIE",
+    "critic": 9.4
+  },
+  {
+    "id": "cv_348",
+    "title": "Rick and Morty",
+    "originalTitle": "Rick and Morty",
+    "year": 2013,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_349",
+    "title": "Die Simpsons",
+    "originalTitle": "The Simpsons",
+    "year": 1989,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_350",
+    "title": "Futurama",
+    "originalTitle": "Futurama",
+    "year": 1999,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_351",
+    "title": "Invincible",
+    "originalTitle": "Invincible",
+    "year": 2021,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_352",
+    "title": "Blue Eye Samurai",
+    "originalTitle": "Blue Eye Samurai",
+    "year": 2023,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_353",
+    "title": "Vinland Saga",
+    "originalTitle": "Vinland Saga",
+    "year": 2019,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_354",
+    "title": "Vikings",
+    "originalTitle": "Vikings",
+    "year": 2013,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_355",
+    "title": "Rom",
+    "originalTitle": "Rome",
+    "year": 2005,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_356",
+    "title": "The Crown",
+    "originalTitle": "The Crown",
+    "year": 2016,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_357",
+    "title": "Das Damengambit",
+    "originalTitle": "The Queen's Gambit",
+    "year": 2020,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_358",
+    "title": "Mare of Easttown",
+    "originalTitle": "Mare of Easttown",
+    "year": 2021,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_359",
+    "title": "The White Lotus",
+    "originalTitle": "The White Lotus",
+    "year": 2021,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_360",
+    "title": "For All Mankind",
+    "originalTitle": "For All Mankind",
+    "year": 2019,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_361",
+    "title": "Foundation",
+    "originalTitle": "Foundation",
+    "year": 2021,
+    "type": "SERIE",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_362",
+    "title": "Dark Matter – Der Zeitenläufer",
+    "originalTitle": "Dark Matter",
+    "year": 2024,
+    "type": "SERIE",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_363",
+    "title": "3 Body Problem",
+    "originalTitle": "3 Body Problem",
+    "year": 2024,
+    "type": "SERIE",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_364",
+    "title": "Star Trek: Strange New Worlds",
+    "originalTitle": "Star Trek: Strange New Worlds",
+    "year": 2022,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_365",
+    "title": "Dexter",
+    "originalTitle": "Dexter",
+    "year": 2006,
+    "type": "SERIE",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_366",
+    "title": "Hannibal",
+    "originalTitle": "Hannibal",
+    "year": 2013,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_367",
+    "title": "Spuk in Hill House",
+    "originalTitle": "The Haunting of Hill House",
+    "year": 2018,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_368",
+    "title": "Midnight Mass",
+    "originalTitle": "Midnight Mass",
+    "year": 2021,
+    "type": "SERIE",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_369",
+    "title": "Squid Game",
+    "originalTitle": "Squid Game",
+    "year": 2021,
+    "type": "SERIE",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_370",
+    "title": "Haus des Geldes",
+    "originalTitle": "Money Heist",
+    "year": 2017,
+    "type": "SERIE",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_371",
+    "title": "Ripley",
+    "originalTitle": "Ripley",
+    "year": 2024,
+    "type": "SERIE",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_372",
+    "title": "The Pitt",
+    "originalTitle": "The Pitt",
+    "year": 2025,
+    "type": "SERIE",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_373",
+    "title": "Der Tatortreiniger",
+    "originalTitle": "Der Tatortreiniger",
+    "year": 2011,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_374",
+    "title": "Nausicaä aus dem Tal der Winde",
+    "originalTitle": "Nausicaä of the Valley of the Wind",
+    "year": 1984,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_375",
+    "title": "Mein Nachbar Totoro",
+    "originalTitle": "My Neighbor Totoro",
+    "year": 1988,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_376",
+    "title": "Das Schloss im Himmel",
+    "originalTitle": "Castle in the Sky",
+    "year": 1986,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_377",
+    "title": "Perfect Blue",
+    "originalTitle": "Perfect Blue",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_378",
+    "title": "Paprika",
+    "originalTitle": "Paprika",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_379",
+    "title": "Suzume",
+    "originalTitle": "Suzume",
+    "year": 2022,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_380",
+    "title": "Findet Nemo",
+    "originalTitle": "Finding Nemo",
+    "year": 2003,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_381",
+    "title": "Die Unglaublichen – The Incredibles",
+    "originalTitle": "The Incredibles",
+    "year": 2004,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_382",
+    "title": "Ratatouille",
+    "originalTitle": "Ratatouille",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_383",
+    "title": "Oben",
+    "originalTitle": "Up",
+    "year": 2009,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_384",
+    "title": "Alles steht Kopf",
+    "originalTitle": "Inside Out",
+    "year": 2015,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_385",
+    "title": "Coco – Lebendiger als das Leben!",
+    "originalTitle": "Coco",
+    "year": 2017,
+    "type": "FILM",
+    "critic": 9.0
+  },
+  {
+    "id": "cv_386",
+    "title": "Drachenzähmen leicht gemacht",
+    "originalTitle": "How to Train Your Dragon",
+    "year": 2010,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_387",
+    "title": "Der Gigant aus dem All",
+    "originalTitle": "The Iron Giant",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_388",
+    "title": "Klaus",
+    "originalTitle": "Klaus",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_389",
+    "title": "Harry Potter und der Stein der Weisen",
+    "originalTitle": "Harry Potter and the Sorcerer's Stone",
+    "year": 2001,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_390",
+    "title": "Harry Potter und der Gefangene von Askaban",
+    "originalTitle": "Harry Potter and the Prisoner of Azkaban",
+    "year": 2004,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_391",
+    "title": "Harry Potter und die Heiligtümer des Todes – Teil 2",
+    "originalTitle": "Harry Potter and the Deathly Hallows: Part 2",
+    "year": 2011,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_392",
+    "title": "Der Hobbit: Eine unerwartete Reise",
+    "originalTitle": "The Hobbit: An Unexpected Journey",
+    "year": 2012,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_393",
+    "title": "Die unendliche Geschichte",
+    "originalTitle": "The NeverEnding Story",
+    "year": 1984,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_394",
+    "title": "Die Braut des Prinzen",
+    "originalTitle": "The Princess Bride",
+    "year": 1987,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_395",
+    "title": "Moon",
+    "originalTitle": "Moon",
+    "year": 2009,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_396",
+    "title": "Sunshine",
+    "originalTitle": "Sunshine",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_397",
+    "title": "Minority Report",
+    "originalTitle": "Minority Report",
+    "year": 2002,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_398",
+    "title": "Contact",
+    "originalTitle": "Contact",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_399",
+    "title": "Abyss – Abgrund des Todes",
+    "originalTitle": "The Abyss",
+    "year": 1989,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_400",
+    "title": "Starship Troopers",
+    "originalTitle": "Starship Troopers",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_401",
+    "title": "Looper",
+    "originalTitle": "Looper",
+    "year": 2012,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_402",
+    "title": "Annihilation – Auslöschung",
+    "originalTitle": "Annihilation",
+    "year": 2018,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_403",
+    "title": "Planet der Affen: Revolution",
+    "originalTitle": "Dawn of the Planet of the Apes",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_404",
+    "title": "Star Wars: Episode III – Die Rache der Sith",
+    "originalTitle": "Star Wars: Episode III – Revenge of the Sith",
+    "year": 2005,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_405",
+    "title": "Ready Player One",
+    "originalTitle": "Ready Player One",
+    "year": 2018,
+    "type": "FILM",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_406",
+    "title": "Scream – Schrei!",
+    "originalTitle": "Scream",
+    "year": 1996,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_407",
+    "title": "Conjuring – Die Heimsuchung",
+    "originalTitle": "The Conjuring",
+    "year": 2013,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_408",
+    "title": "A Quiet Place",
+    "originalTitle": "A Quiet Place",
+    "year": 2018,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_409",
+    "title": "Midsommar",
+    "originalTitle": "Midsommar",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_410",
+    "title": "The Witch",
+    "originalTitle": "The Witch",
+    "year": 2015,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_411",
+    "title": "28 Days Later",
+    "originalTitle": "28 Days Later",
+    "year": 2002,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_412",
+    "title": "Train to Busan",
+    "originalTitle": "Train to Busan",
+    "year": 2016,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_413",
+    "title": "ES",
+    "originalTitle": "It",
+    "year": 2017,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_414",
+    "title": "Tanz der Teufel II",
+    "originalTitle": "Evil Dead II",
+    "year": 1987,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_415",
+    "title": "Shaun of the Dead",
+    "originalTitle": "Shaun of the Dead",
+    "year": 2004,
+    "type": "FILM",
+    "critic": 8.8
+  },
+  {
+    "id": "cv_416",
+    "title": "Hot Fuzz – Zwei abgewichste Profis",
+    "originalTitle": "Hot Fuzz",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_417",
+    "title": "Superbad",
+    "originalTitle": "Superbad",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_418",
+    "title": "Hangover",
+    "originalTitle": "The Hangover",
+    "year": 2009,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_419",
+    "title": "Tropic Thunder",
+    "originalTitle": "Tropic Thunder",
+    "year": 2008,
+    "type": "FILM",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_420",
+    "title": "Zombieland",
+    "originalTitle": "Zombieland",
+    "year": 2009,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_421",
+    "title": "Deadpool",
+    "originalTitle": "Deadpool",
+    "year": 2016,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_422",
+    "title": "Ein Fisch namens Wanda",
+    "originalTitle": "A Fish Called Wanda",
+    "year": 1988,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_423",
+    "title": "Bang Boom Bang – Ein todsicheres Ding",
+    "originalTitle": "Bang Boom Bang – Ein todsicheres Ding",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_424",
+    "title": "The Raid",
+    "originalTitle": "The Raid",
+    "year": 2011,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_425",
+    "title": "Mission: Impossible – Fallout",
+    "originalTitle": "Mission: Impossible – Fallout",
+    "year": 2018,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_426",
+    "title": "Logan – The Wolverine",
+    "originalTitle": "Logan",
+    "year": 2017,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_427",
+    "title": "Iron Man",
+    "originalTitle": "Iron Man",
+    "year": 2008,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_428",
+    "title": "Der blutige Pfad Gottes",
+    "originalTitle": "The Boondock Saints",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_429",
+    "title": "Apocalypto",
+    "originalTitle": "Apocalypto",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_430",
+    "title": "300",
+    "originalTitle": "300",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_431",
+    "title": "Die Verblendung",
+    "originalTitle": "The Girl with the Dragon Tattoo",
+    "year": 2011,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_432",
+    "title": "Wind River",
+    "originalTitle": "Wind River",
+    "year": 2017,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_433",
+    "title": "Der unsichtbare Gast",
+    "originalTitle": "The Invisible Guest",
+    "year": 2016,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_434",
+    "title": "In ihren Augen",
+    "originalTitle": "The Secret in Their Eyes",
+    "year": 2009,
+    "type": "FILM",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_435",
+    "title": "Das Bourne Ultimatum",
+    "originalTitle": "The Bourne Ultimatum",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_436",
+    "title": "Uncut Gems – Der schwarze Diamant",
+    "originalTitle": "Uncut Gems",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 8.6
+  },
+  {
+    "id": "cv_437",
+    "title": "Krieg der Welten",
+    "originalTitle": "War of the Worlds",
+    "year": 2005,
+    "type": "FILM",
+    "critic": 8.1
+  },
+  {
+    "id": "cv_438",
+    "title": "Disclosure Day",
+    "originalTitle": "Disclosure Day",
+    "year": 2026,
+    "type": "FILM",
+    "critic": 8.7
+  },
+  {
+    "id": "cv_439",
+    "title": "Supergirl: Woman of Tomorrow",
+    "originalTitle": "Supergirl: Woman of Tomorrow",
+    "year": 2026,
+    "type": "FILM",
+    "critic": 8.2
+  },
+  {
+    "id": "cv_440",
+    "title": "Toy Story 5",
+    "originalTitle": "Toy Story 5",
+    "year": 2026,
+    "type": "FILM",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_441",
+    "title": "Spider-Man: Brand New Day",
+    "originalTitle": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_442",
+    "title": "Avengers: Secret Wars",
+    "originalTitle": "Avengers: Secret Wars",
+    "year": 2027,
+    "type": "FILM",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_443",
+    "title": "The Legend of Zelda",
+    "originalTitle": "The Legend of Zelda",
+    "year": 2027,
+    "type": "FILM",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_444",
+    "title": "Lanterns",
+    "originalTitle": "Lanterns",
+    "year": 2026,
+    "type": "SERIE",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_445",
+    "title": "Harry Potter (HBO-Serie)",
+    "originalTitle": "Harry Potter",
+    "year": 2027,
+    "type": "SERIE",
+    "critic": 8.5
+  },
+  {
+    "id": "cv_446",
+    "title": "Euphoria – Staffel 3",
+    "originalTitle": "Euphoria",
+    "year": 2026,
+    "type": "SERIE",
+    "critic": 8.4
+  },
+  {
+    "id": "cv_447",
+    "title": "The Boys – Staffel 5 (Finale)",
+    "originalTitle": "The Boys",
+    "year": 2026,
+    "type": "SERIE",
+    "critic": 8.9
+  },
+  {
+    "id": "cv_448",
+    "title": "Matrix Reloaded",
+    "originalTitle": "The Matrix Reloaded",
+    "year": 2003,
+    "type": "FILM",
+    "critic": 7.2
+  },
+  {
+    "id": "cv_449",
+    "title": "Matrix Revolutions",
+    "originalTitle": "The Matrix Revolutions",
+    "year": 2003,
+    "type": "FILM",
+    "critic": 6.7
+  },
+  {
+    "id": "cv_450",
+    "title": "Matrix Resurrections",
+    "originalTitle": "The Matrix Resurrections",
+    "year": 2021,
+    "type": "FILM",
+    "critic": 5.7
+  },
+  {
+    "id": "cv_451",
+    "title": "Animatrix",
+    "originalTitle": "The Animatrix",
+    "year": 2003,
+    "type": "FILM",
+    "critic": 7.3
+  },
+  {
+    "id": "cv_452",
+    "title": "Dumm und Dümmer",
+    "originalTitle": "Dumb and Dumber",
+    "year": 1994,
+    "type": "FILM",
+    "critic": 7.3
+  },
+  {
+    "id": "cv_453",
+    "title": "187 – Eine tödliche Zahl",
+    "originalTitle": "One Eight Seven",
+    "year": 1997,
+    "type": "FILM",
+    "critic": 6.7
+  },
+  {
+    "id": "cv_454",
+    "title": "Kevin – Allein in New York",
+    "originalTitle": "Home Alone 2: Lost in New York",
+    "year": 1992,
+    "type": "FILM",
+    "critic": 6.9
+  },
+  {
+    "id": "cv_455",
+    "title": "Zurück in die Zukunft III",
+    "originalTitle": "Back to the Future Part III",
+    "year": 1990,
+    "type": "FILM",
+    "critic": 7.5
+  },
+  {
+    "id": "cv_456",
+    "title": "Indiana Jones und der Tempel des Todes",
+    "originalTitle": "Indiana Jones and the Temple of Doom",
+    "year": 1984,
+    "type": "FILM",
+    "critic": 7.5
+  },
+  {
+    "id": "cv_457",
+    "title": "Stirb langsam 2",
+    "originalTitle": "Die Hard 2",
+    "year": 1990,
+    "type": "FILM",
+    "critic": 7.1
+  },
+  {
+    "id": "cv_458",
+    "title": "Stirb langsam – Jetzt erst recht",
+    "originalTitle": "Die Hard with a Vengeance",
+    "year": 1995,
+    "type": "FILM",
+    "critic": 7.6
+  },
+  {
+    "id": "cv_459",
+    "title": "Kill Bill: Volume 2",
+    "originalTitle": "Kill Bill: Volume 2",
+    "year": 2004,
+    "type": "FILM",
+    "critic": 8.0
+  },
+  {
+    "id": "cv_460",
+    "title": "John Wick: Kapitel 2",
+    "originalTitle": "John Wick: Chapter 2",
+    "year": 2017,
+    "type": "FILM",
+    "critic": 7.4
+  },
+  {
+    "id": "cv_461",
+    "title": "John Wick: Kapitel 3",
+    "originalTitle": "John Wick: Chapter 3 – Parabellum",
+    "year": 2019,
+    "type": "FILM",
+    "critic": 7.4
+  },
+  {
+    "id": "cv_462",
+    "title": "Pirates of the Caribbean – Fluch der Karibik 2",
+    "originalTitle": "Pirates of the Caribbean: Dead Man's Chest",
+    "year": 2006,
+    "type": "FILM",
+    "critic": 7.4
+  },
+  {
+    "id": "cv_463",
+    "title": "Pirates of the Caribbean – Am Ende der Welt",
+    "originalTitle": "Pirates of the Caribbean: At World's End",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 7.1
+  },
+  {
+    "id": "cv_464",
+    "title": "Der Hobbit: Smaugs Einöde",
+    "originalTitle": "The Hobbit: The Desolation of Smaug",
+    "year": 2013,
+    "type": "FILM",
+    "critic": 7.8
+  },
+  {
+    "id": "cv_465",
+    "title": "Der Hobbit: Die Schlacht der fünf Heere",
+    "originalTitle": "The Hobbit: The Battle of the Five Armies",
+    "year": 2014,
+    "type": "FILM",
+    "critic": 7.4
+  },
+  {
+    "id": "cv_466",
+    "title": "Harry Potter und die Kammer des Schreckens",
+    "originalTitle": "Harry Potter and the Chamber of Secrets",
+    "year": 2002,
+    "type": "FILM",
+    "critic": 7.4
+  },
+  {
+    "id": "cv_467",
+    "title": "Harry Potter und der Feuerkelch",
+    "originalTitle": "Harry Potter and the Goblet of Fire",
+    "year": 2005,
+    "type": "FILM",
+    "critic": 7.7
+  },
+  {
+    "id": "cv_468",
+    "title": "Harry Potter und der Orden des Phönix",
+    "originalTitle": "Harry Potter and the Order of the Phoenix",
+    "year": 2007,
+    "type": "FILM",
+    "critic": 7.5
+  },
+  {
+    "id": "cv_469",
+    "title": "Harry Potter und der Halbblutprinz",
+    "originalTitle": "Harry Potter and the Half-Blood Prince",
+    "year": 2009,
+    "type": "FILM",
+    "critic": 7.6
+  },
+  {
+    "id": "cv_470",
+    "title": "Harry Potter und die Heiligtümer des Todes – Teil 1",
+    "originalTitle": "Harry Potter and the Deathly Hallows: Part 1",
+    "year": 2010,
+    "type": "FILM",
+    "critic": 7.7
+  },
+  {
+    "id": "cv_471",
+    "title": "Toy Story 2",
+    "originalTitle": "Toy Story 2",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 7.9
+  },
+  {
+    "id": "cv_472",
+    "title": "Toy Story 3",
+    "originalTitle": "Toy Story 3",
+    "year": 2010,
+    "type": "FILM",
+    "critic": 8.3
+  },
+  {
+    "id": "cv_473",
+    "title": "Star Wars: Episode I – Die dunkle Bedrohung",
+    "originalTitle": "Star Wars: Episode I – The Phantom Menace",
+    "year": 1999,
+    "type": "FILM",
+    "critic": 6.5
+  },
+  {
+    "id": "cv_474",
+    "title": "Star Wars: Episode II – Angriff der Klonkrieger",
+    "originalTitle": "Star Wars: Episode II – Attack of the Clones",
+    "year": 2002,
+    "type": "FILM",
+    "critic": 6.6
+  },
+  {
+    "id": "cv_475",
+    "title": "Star Wars: Das Erwachen der Macht",
+    "originalTitle": "Star Wars: The Force Awakens",
+    "year": 2015,
+    "type": "FILM",
+    "critic": 7.8
+  },
+  {
+    "id": "cv_476",
+    "title": "Die Bourne Verschwörung",
+    "originalTitle": "The Bourne Supremacy",
+    "year": 2004,
+    "type": "FILM",
+    "critic": 7.7
+  },
+  {
+    "id": "cv_477",
+    "title": "Mission: Impossible",
+    "originalTitle": "Mission: Impossible",
+    "year": 1996,
+    "type": "FILM",
+    "critic": 7.2
+  },
+  {
+    "id": "cv_478",
+    "title": "Mission: Impossible – Phantom Protokoll",
+    "originalTitle": "Mission: Impossible – Ghost Protocol",
+    "year": 2011,
+    "type": "FILM",
+    "critic": 7.4
+  },
+  {
+    "id": "cv_479",
+    "title": "Mission: Impossible – Rogue Nation",
+    "originalTitle": "Mission: Impossible – Rogue Nation",
+    "year": 2015,
+    "type": "FILM",
+    "critic": 7.4
+  },
+  {
+    "id": "cv_480",
+    "title": "James Bond 007: Keine Zeit zu sterben",
+    "originalTitle": "No Time to Die",
+    "year": 2021,
+    "type": "FILM",
+    "critic": 7.3
+  }
+]

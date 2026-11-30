@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-29T21:00:00Z",
+  "refreshCursor": 0,
+  "stats": {
+    "builtinRatingsTracked": 0,
+    "newTitlesCount": 0,
+    "lastRunRefreshed": 0,
+    "lastRunAdded": 0
+  },
+  "criticOverrides": {},
+  "newItems": []
+}
