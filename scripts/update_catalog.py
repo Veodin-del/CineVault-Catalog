@@ -11,6 +11,7 @@ Laeuft woechentlich vollautomatisch auf GitHubs Servern (0% Akkuverbrauch am Han
 
 import datetime
 import json
+import os
 import pathlib
 import re
 import time
@@ -25,7 +26,7 @@ SEED_PATH = ROOT / "builtin_seed.json"
 
 USER_AGENT = "CineVaultAutoCatalog/1.0 (https://github.com/; non-commercial personal archive)"
 MAX_NEW_ITEMS = 250
-RATINGS_PER_RUN = 100  # Rotates cleanly across all titles without hitting rate limits
+RATINGS_PER_RUN = 480 if os.environ.get('FULL_REFRESH') == '1' else 160  # Manual dispatch refreshes all 480 titles + verified vertical posters + cast!
 
 
 def norm_key(text: str) -> str:
@@ -266,7 +267,12 @@ def discover_imdb_trending_titles():
             genres = t.get("genres") or []
             rt_sec = t.get("runtimeSeconds")
             rt = f"{round(int(rt_sec) / 60)} Min." if rt_sec else ("Serie" if m_type == "SERIE" else "")
-            poster = resize_imdb_poster((t.get("primaryImage") or {}).get("url", ""))
+            p_img = t.get("primaryImage") or {}
+            pw, ph = int(p_img.get("width") or 0), int(p_img.get("height") or 0)
+            poster = resize_imdb_poster(p_img.get("url", "")) if (ph == 0 or pw == 0 or (pw / ph) <= 0.92) else ""
+            stars_raw = t.get("stars") or []
+            cast_names = [str(st.get("displayName") or st.get("name") or "").strip() for st in stars_raw if isinstance(st, dict)]
+            cast_names = [n for n in cast_names if n][:5]
             out.append({
                 "imdbId": imdb_id,
                 "title": primary,
@@ -278,6 +284,7 @@ def discover_imdb_trending_titles():
                 "streaming": "Netflix" if m_type == "SERIE" else "Kino",
                 "streams": ["Netflix", "Prime Video"] if m_type == "SERIE" else ["Kino", "4K / Blu-ray"],
                 "director": "",
+                "cast": cast_names,
                 "runtime": rt,
                 "critic": round(rating, 1),
                 "coverUrl": poster,
@@ -412,12 +419,28 @@ def main():
             if info and isinstance(info, dict):
                 r_val = (info.get("rating") or {}).get("aggregateRating")
                 found_id = info.get("id") or imdb_id
+                entry = dict(existing_ov)
+                updated_any = False
                 if isinstance(r_val, (int, float)) and 1.0 <= float(r_val) <= 10.0:
-                    entry = dict(existing_ov)
                     entry["critic"] = round(float(r_val), 1)
-                    if found_id and str(found_id).startswith("tt"):
-                        entry["imdbId"] = found_id
-                        known_imdb_ids.add(found_id)
+                    updated_any = True
+                if found_id and str(found_id).startswith("tt"):
+                    entry["imdbId"] = found_id
+                    known_imdb_ids.add(found_id)
+                p_img = info.get("primaryImage") or {}
+                p_url = resize_imdb_poster(p_img.get("url", ""))
+                pw, ph = int(p_img.get("width") or 0), int(p_img.get("height") or 0)
+                if p_url and (ph == 0 or pw == 0 or (pw / ph) <= 0.92):
+                    entry["coverUrl"] = p_url
+                    updated_any = True
+                stars_raw = info.get("stars") or []
+                if isinstance(stars_raw, list) and stars_raw:
+                    cast_names = [str(st.get("displayName") or st.get("name") or "").strip() for st in stars_raw if isinstance(st, dict)]
+                    cast_names = [n for n in cast_names if n][:5]
+                    if cast_names:
+                        entry["cast"] = cast_names
+                        updated_any = True
+                if updated_any:
                     overrides[sid] = entry
                     refreshed_count += 1
             time.sleep(0.28)
