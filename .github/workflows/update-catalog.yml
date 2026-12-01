@@ -21,7 +21,9 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Fetch new releases & refresh IMDb critic ratings
+      - name: Fetch new releases, verified vertical posters, cast & IMDb ratings
+        env:
+          FULL_REFRESH: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
         run: python3 scripts/update_catalog.py
 
       - name: Commit updated catalog.json if changed
